@@ -1,0 +1,105 @@
+:root {
+    --masala: #3E3331;
+    --donkey-brown: #AA9480;
+    --satin-linen: #E3DDD4;
+    --como: #527365;
+}
+
+.stApp {
+    background: var(--satin-linen);
+    color: var(--masala);
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+.stApp,
+.stApp button,
+.stApp input,
+.stApp textarea {
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+.stApp h1,
+.stApp h2,
+.stApp h3 {
+    font-family: "Georgia", "Times New Roman", serif;
+    letter-spacing: -0.02em;
+}
+
+[data-testid="stSidebar"] {
+    background: var(--masala);
+    border-right: 1px solid var(--donkey-brown);
+}
+
+[data-testid="stSidebar"] *,
+[data-testid="stSidebar"] label {
+    color: var(--satin-linen) !important;
+}
+
+h1, h2, h3, p, span, label {
+    color: var(--masala);
+}
+
+[data-testid="stHeader"] {
+    background: rgba(227, 221, 212, 0.92);
+}
+
+[data-testid="stFileUploader"] {
+    box-sizing: border-box;
+    padding: 12px 16px;
+}
+
+[data-testid="stTextArea"] textarea {
+    background: #F5F1EB;
+    border: 1px solid var(--donkey-brown);
+    border-radius: 10px;
+    color: var(--masala);
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    box-sizing: border-box;
+    padding: 12px 16px;
+}
+
+[data-testid="stMetric"] {
+    background: var(--como);
+    border: 1px solid var(--masala);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+[data-testid="stMetric"] * {
+    color: #FFFFFF !important;
+}
+
+[data-testid="stExpander"] {
+    background: #F5F1EB;
+    border: 1px solid var(--donkey-brown);
+    border-radius: 10px;
+}
+
+[data-testid="stAlert"] {
+    background: #F5F1EB;
+    border-left: 5px solid var(--como);
+    color: var(--masala);
+}
+
+.stButton > button {
+    background: var(--como);
+    border: 1px solid var(--masala);
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.stButton > button:hover {
+    background: var(--masala);
+    border-color: var(--masala);
+    color: #FFFFFF;
+}
+
+.stButton > button:disabled {
+    background: var(--donkey-brown);
+    border-color: var(--donkey-brown);
+    color: var(--masala);
+    opacity: 0.65;
+}
