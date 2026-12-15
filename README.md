@@ -41,7 +41,7 @@ Open the local URL printed by Streamlit, usually <http://localhost:8501>.
 
 ### Local demo mode
 
-Enable **Use local demo mode** in the sidebar. It needs no API key and compares a limited built-in list of technologies. This mode is intended for trying the interface; it does not use AI and does not extract experience, roles, or education.
+Enable **Use local demo mode** in the sidebar. It needs no API key and compares a limited built in list of technologies. This mode is intended for trying the interface, it does not use AI and does not extract experience, roles, or education.
 
 ### Anthropic AI mode
 
