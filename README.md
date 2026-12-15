@@ -85,11 +85,3 @@ With a key configured, AI mode is selected by default. You can still switch to d
 ├── requirements.txt
 └── pytest.ini
 ```
-
-## Adding screenshots
-
-Add additional screenshot files under `assets/` and embed them with Markdown:
-
-```md
-![Analysis results](assets/analysis-results.png)
-```
